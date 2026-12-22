@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don't Look Down · Shelby Robbins × Vavada</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050507">
+<meta property="og:title" content="Don't Look Down · Shelby Robbins × Vavada">
+<meta property="og:image" content="https://callierounds.com/dont-look-down/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#050507;--red:#FF2A4B;--blush:#FFC2B4;--mute:rgba(255,255,255,.66);--faint:rgba(255,255,255,.16);--pad:32px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink)}
+body{background:var(--ink);color:#fff;font-family:"Inter Tight",Helvetica,Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5;position:relative}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+body:after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:50;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.bar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad);font-size:13px;letter-spacing:.02em;transition:background .4s}
+.bar.solid{background:linear-gradient(180deg,rgba(5,5,7,.8),rgba(5,5,7,0))}
+.bar img{height:15px;width:auto}
+.lock{display:flex;align-items:center;gap:10px;opacity:0;transition:opacity .4s}.bar.past .lock{opacity:1}
+.bar .lock .av{width:26px;height:26px;border-radius:50%;object-fit:cover}.lock b{font-weight:400;font-size:14px}.lock i{font-style:normal;opacity:.8}
+.bar span{text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.progress{position:fixed;left:0;top:0;height:2px;background:var(--red);z-index:41;width:0;box-shadow:0 0 12px var(--red)}
+.slide{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:120px var(--pad)}
+.inner{width:100%;max-width:1280px;margin:0 auto;position:relative;z-index:6}
+.bg,.shade{position:absolute;inset:0}.bg{z-index:0}.shade{z-index:1}
+.bg img,.bg video{width:100%;height:100%;object-fit:cover}
+h1,h2{font-weight:200;letter-spacing:-.035em;line-height:1}
+h1{font-size:clamp(60px,11vw,168px)}
+h2{font-size:clamp(42px,6.4vw,100px)}
+.grad{background:linear-gradient(180deg,#fff 0%,#fff 25%,#ff6f7f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#ff6b80;margin-bottom:26px;font-weight:400}
+.lead{font-size:clamp(17px,1.5vw,21px);color:rgba(255,255,255,.84);max-width:560px;margin-top:30px;text-wrap:pretty}
+.r{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1),filter 1.1s}
+.in .r{opacity:1;transform:none;filter:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
+
+#hero{padding:0;perspective:1200px}
+#hero .frame{position:absolute;inset:0;overflow:hidden}
+#hero .shade{background:linear-gradient(90deg,rgba(30,14,24,.5) 0%,rgba(30,14,24,.18) 42%,rgba(30,14,24,0) 62%),linear-gradient(0deg,rgba(24,12,18,.5),rgba(24,12,18,0) 30%)}
+#hero .bg img{object-position:100% 50%;will-change:transform}
+#hero .inner{padding:0 var(--pad);transform-style:preserve-3d}
+.duet{display:flex;align-items:center;gap:24px;margin-bottom:34px}
+.person{display:flex;align-items:center;gap:16px;text-decoration:none}
+.ring{width:92px;height:92px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5);flex:none}
+.ring img{width:100%;height:100%;border-radius:50%;border:3px solid #14101a;object-fit:cover}
+.nm b{display:block;font-weight:400;font-size:clamp(22px,2.1vw,30px);letter-spacing:-.02em;line-height:1.15}
+.nm em{display:flex;align-items:center;gap:7px;font-style:normal;font-size:16px;color:rgba(255,255,255,.88);margin-top:4px}
+.ig{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.9}.ig .dot{fill:#fff;stroke:none}
+.duet .x{font-size:34px;font-weight:200}
+.duet .vv{height:clamp(24px,2.5vw,36px);width:auto}
+.wx{display:inline-block;white-space:nowrap}.ch{display:inline-block;will-change:transform,opacity}
+.scrollcue{position:absolute;bottom:28px;right:var(--pad);z-index:6;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+
+#hook{padding:0}
+.snd{position:fixed;z-index:9999;right:24px;bottom:24px;display:flex;align-items:center;gap:8px;padding:10px 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(10,8,10,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font:500 13px/1 "Inter Tight",sans-serif;letter-spacing:.04em;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .4s}
+.snd.show{opacity:1;pointer-events:auto}
+.snd svg{width:16px;height:16px}
+@media(max-width:820px){.snd{right:16px;bottom:16px}}
+
+#hook .frame{position:absolute;inset:0;overflow:hidden}
+#hook .shade{background:linear-gradient(90deg,rgba(30,14,24,.72) 0%,rgba(30,14,24,.4) 26%,rgba(30,14,24,0) 42%,rgba(30,14,24,0) 60%,rgba(30,14,24,.4) 74%,rgba(30,14,24,.7) 100%)}
+#hook .inner{max-width:1600px;padding:0 var(--pad);display:grid;grid-template-columns:30% 25%;justify-content:space-between;align-items:center}
+#hook h2{font-size:clamp(38px,4.6vw,78px)}
+#hook .lead{margin:0}
+
+#lead .inner{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.stats{display:flex;gap:44px;margin-top:44px;flex-wrap:wrap}
+.stats b{display:block;font-weight:200;font-size:clamp(44px,5vw,76px);letter-spacing:-.05em;line-height:1}
+.stats div>span{font-size:14px;color:var(--mute);display:block;margin-top:8px;max-width:210px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.links a{font-size:13px;text-decoration:none;border:1px solid rgba(255,42,75,.55);border-radius:999px;padding:8px 14px;background:rgba(255,42,75,.08);transition:background .3s}
+.links a:hover{background:rgba(255,42,75,.28)}
+.photos{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:min(74vh,700px)}
+.photos div{border-radius:20px;overflow:hidden}
+.photos div:first-child{grid-row:1/-1}
+.photos img{width:100%;height:100%;object-fit:cover}
+
+#concept{padding:0;align-items:flex-end}
+#concept .shade{background:linear-gradient(0deg,rgba(5,5,7,.95) 0%,rgba(5,5,7,.62) 26%,rgba(5,5,7,0) 52%)}
+#concept .inner{padding:55vh var(--pad) 44px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+#concept .lead{margin:0;max-width:600px}
+#beat{padding:0;align-items:flex-start}
+#beat .shade{background:linear-gradient(90deg,rgba(5,5,7,.1) 35%,rgba(5,5,7,.72) 100%)}
+#beat .bg img{object-position:50% 50%}
+#beat h2{margin-left:66%;font-size:clamp(32px,3.6vw,60px)}
+#beat .inner{padding:92px var(--pad) 0}
+#hook .bg img{object-position:50% 100%}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:4px;position:relative}
+.duo div{overflow:hidden;height:min(86vh,820px)}
+.duo img{width:100%;height:100%;object-fit:cover}
+.duo div:first-child img{object-position:62% 30%}.duo div:last-child img{object-position:78% 40%}
+
+#gets{background:radial-gradient(60% 60% at 90% 10%,rgba(255,42,75,.24),transparent 70%),var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:60px}
+.card{border:1px solid var(--faint);border-radius:20px;padding:26px 24px 30px;background:rgba(14,12,16,.92)}
+.card b{display:block;font-weight:300;font-size:clamp(23px,1.9vw,28px);letter-spacing:-.025em;line-height:1.15;margin-bottom:14px}
+.card p{font-size:15px;color:var(--mute)}
+
+#time{background:var(--ink)}#time .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}#time .shade{background:linear-gradient(0deg,rgba(5,5,7,.92) 0%,rgba(5,5,7,.65) 45%,rgba(5,5,7,.45) 100%)}
+.track{position:relative;margin-top:84px;display:grid;grid-template-columns:repeat(2,1fr)}
+.track:before,.fill{content:"";position:absolute;left:0;top:7px;height:1px}
+.track:before{right:0;background:var(--faint)}
+.fill{width:0;background:var(--red);box-shadow:0 0 14px var(--red);transition:width 2.4s cubic-bezier(.4,0,.2,1)}
+.in .fill{width:100%}
+.stop{position:relative;padding-right:32px}
+.stop i{display:block;width:15px;height:15px;border-radius:50%;background:var(--red);box-shadow:0 0 16px var(--red);margin-bottom:26px;position:relative;z-index:1}
+.stop em{font-style:normal;font-size:14px;color:#ff8494;display:block;margin-bottom:6px}
+.stop b{display:block;font-weight:300;font-size:clamp(24px,2.3vw,34px);letter-spacing:-.025em;line-height:1.15;margin-bottom:10px}
+.stop span{font-size:15px;color:var(--mute);display:block;max-width:300px}
+
+#invest{background:radial-gradient(60% 60% at 50% 45%,rgba(255,42,75,.3),transparent 70%),var(--ink);text-align:center}
+.price{font-size:clamp(76px,16vw,236px);font-weight:200;letter-spacing:-.06em;line-height:.95;font-variant-numeric:tabular-nums}
+#invest .lead{margin:22px auto 0}
+.pay{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px;text-align:left}
+.pay div{border:1px solid var(--faint);border-radius:18px;padding:22px;background:rgba(14,12,16,.92)}
+.pay b{display:block;font-weight:200;font-size:32px;letter-spacing:-.04em;line-height:1.1}
+.pay span{display:block;font-size:14px;color:var(--mute);margin-top:8px}
+
+#close .bg{left:26%}
+#close .shade{background:linear-gradient(90deg,#050507 26%,rgba(5,5,7,.72) 42%,rgba(5,5,7,0) 66%)}
+#close .bg img{object-position:70% 50%}
+#close .mail{display:inline-block;margin-top:34px;font-size:clamp(19px,2vw,26px);color:#fff;text-decoration:none;background:var(--red);border-radius:999px;padding:14px 26px;font-weight:400}
+
+@media (max-width:900px){
+ #lead .inner{grid-template-columns:1fr;gap:44px}.photos{height:auto;aspect-ratio:1/1}
+ .cards,.pay{grid-template-columns:1fr 1fr}
+ #hook .inner,#concept .inner{grid-template-columns:1fr;gap:20px}
+ #hook{align-items:flex-end}#hook .inner{padding-bottom:56px}#hook .shade{background:linear-gradient(0deg,rgba(5,5,7,.92) 0%,rgba(5,5,7,.5) 40%,rgba(5,5,7,0) 65%)}
+}
+@media (max-width:640px){
+ :root{--pad:18px}
+ .slide{padding:92px var(--pad)}
+ h1{font-size:19vw}h2{font-size:11.2vw}
+ .eyebrow{margin-bottom:16px;font-size:11px}
+ .lead{font-size:16px;margin-top:20px}
+ #hero .inner{align-self:flex-end;padding-bottom:56px}
+ .duet{gap:13px;margin-bottom:16px}.person{gap:11px}.ring{width:60px;height:60px;padding:2px}.ring img{border-width:2px}.nm b{font-size:19px}.nm em{font-size:14px;margin-top:1px}.ig{width:16px;height:16px}.duet .x{font-size:24px}.duet .vv{height:21px}
+ #hero .bg{bottom:auto;height:auto}#hero .bg img{width:100%;height:auto}.scrollcue{bottom:20px}
+ .half .bg{bottom:auto;height:60%}#close .bg{left:0}
+ .duo{grid-template-columns:1fr}.duo div{height:auto;aspect-ratio:5/4}
+ #hook.half .shade,#concept.half .shade,#beat.half .shade,#close.half .shade{background:linear-gradient(0deg,#050507 40%,rgba(5,5,7,.75) 47%,rgba(5,5,7,0) 62%)}
+ #hook.half .frame{clip-path:none!important}
+ #concept .bg img{object-position:62% 50%}#beat .bg img{object-position:50% 70%}#hook .bg img{object-position:56% 50%}#close .bg img{object-position:76% 50%}
+ #beat{align-items:flex-end}#beat h2{margin:0;font-size:11.2vw}
+ #hero .shade{background:linear-gradient(0deg,#050507 0%,rgba(5,5,7,.8) 9%,rgba(5,5,7,0) 30%);bottom:auto;aspect-ratio:2/3.004}
+ #hook .inner,#concept .inner{padding-bottom:56px}
+ .stats{gap:26px;margin-top:30px;flex-wrap:nowrap}.stats div>span{font-size:13px}.links{margin-top:26px}
+ #beat .inner{padding:0 var(--pad) 90px}
+ .cards{gap:10px;margin-top:34px}.card{padding:18px 16px 20px;border-radius:16px}.card b{font-size:19px;margin-bottom:8px}.card p{font-size:13.5px;line-height:1.42}
+ .track{grid-template-columns:1fr;gap:34px;margin-top:44px}
+ .track:before{left:7px;right:auto;top:0;bottom:0;width:1px;height:auto}
+ .fill{left:7px;top:0;width:1px!important;height:0;transition:height 2.4s cubic-bezier(.4,0,.2,1)}.in .fill{height:100%}
+ .stop{padding:0 0 0 38px}.stop i{position:absolute;left:0;top:4px}
+ .price{font-size:23vw}
+ .pay{gap:10px;margin-top:34px}.pay div{padding:16px}.pay b{font-size:25px}.pay span{font-size:13px}
+ #close{align-items:flex-end}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none;filter:none}}
+@media (max-width:640px){#hero .bg{overflow:hidden}}
+
+#hook .inner{display:block}#hook .inner>*{max-width:430px}#hook .lead{margin-top:28px}
+#hook .shade{background:linear-gradient(90deg,rgba(5,5,7,.9) 0%,rgba(5,5,7,.74) 28%,rgba(5,5,7,0) 56%)}
+#beat h2{text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.ref{font-size:14px;color:var(--mute);margin-top:20px}.ref a{color:#fff}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:54px}
+.reels figure{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:4/5;background:#111}
+.reels video{width:100%;height:100%;object-fit:cover}
+.reels figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 18px;background:linear-gradient(0deg,rgba(5,5,7,.88),rgba(5,5,7,0));font-size:17px;line-height:1.3}
+@media (max-width:900px){.reels{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){#gets,#time,#invest,#proof{min-height:0;padding-top:76px;padding-bottom:76px}#hook .inner>*{max-width:none}.reels{gap:10px;margin-top:32px}.reels figcaption{font-size:14px;padding:40px 12px 12px}.reels figure{border-radius:16px}
+ #hook.half .shade{background:linear-gradient(0deg,#050507 40%,rgba(5,5,7,.75) 47%,rgba(5,5,7,0) 62%)}.ref{font-size:13px}}
+#sky{position:fixed;inset:0;z-index:0;overflow:hidden;background:linear-gradient(180deg,#0c0a1c 0%,#2a1630 45%,#7a3a46 80%,#d98a6a 115%)}
+#course{position:absolute;inset:0;width:100%;height:100%}
+#course path{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+#lane0{stroke:rgba(255,255,255,.12);stroke-width:26}#lane{stroke:var(--red);stroke-width:4;stroke-dasharray:1 1;stroke-dashoffset:1}
+.hole{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:1.5px dashed rgba(255,255,255,.55);border-radius:4px;background:radial-gradient(circle,#f6d3c2 0%,#c98a86 70%);opacity:.5;transition:opacity .4s,transform .4s}
+.hole.on{opacity:1;transform:scale(1.15)}
+#runner{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,42,75,.35),0 0 24px #ff2a4b}
+#sky:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,6,14,.72) 30%,rgba(6,6,14,.2))}
+#hero,#hook,#concept,#beat,#close{background:var(--ink)}#lead,#gets,#time,#invest,#proof{background:none!important;z-index:1}.slide{z-index:1}
+#lead,#gets,#time,#invest{--mute:rgba(255,255,255,.86)}.card{background:rgba(10,8,22,.84)}.track:before{background:rgba(255,255,255,.4)}
+@media (max-width:640px){#sky:after{background:rgba(6,6,14,.5)}.hole{width:30px;height:30px;margin:-15px 0 0 -15px}#lane0{stroke-width:16}}
+#story{position:relative;z-index:1}
+.st-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:3vh;padding-top:64px;box-sizing:border-box}
+.st-head{padding:0 var(--pad)}.st-head h2{font-size:clamp(30px,3.4vw,54px);margin-top:12px}
+.st-track{display:flex;align-items:flex-end;gap:3.2vw;padding:0 var(--pad);will-change:transform}
+.st-p{flex:0 0 min(50vw,calc((100vh - 360px)*1.5))}
+.st-cap{min-height:104px;margin-bottom:16px}
+.st-cap em{display:block;font-style:normal;font-size:13px;letter-spacing:.16em;color:var(--red);margin-bottom:10px}
+.st-cap b{display:block;font-weight:300;font-size:clamp(22px,1.9vw,32px);letter-spacing:-.025em;line-height:1.12;margin-bottom:8px}
+.st-cap p{font-size:16px;line-height:1.45;color:rgba(255,255,255,.84);max-width:620px}
+.st-p figure{margin:0;aspect-ratio:3/2;border-radius:22px;overflow:hidden;background:#111}
+.st-p img{width:100%;height:100%;object-fit:cover;display:block}
+.st-bar{margin:0 var(--pad);height:2px;background:rgba(255,255,255,.18);border-radius:2px;overflow:hidden}.st-bar i{display:block;height:100%;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+@media (max-width:640px){.st-stage{gap:22px;padding-top:56px}.st-p{flex:0 0 84vw}.st-p figure{aspect-ratio:1/1}.st-cap{min-height:148px;margin-bottom:12px}.st-cap b{font-size:22px}.st-cap p{font-size:14.5px}.st-p figure{border-radius:16px}.st-head h2{font-size:30px}}
+#hero .who{font-size:clamp(20px,2.2vw,32px);font-weight:300;letter-spacing:-.01em;margin-top:26px}
+</style>
+</head>
+<body>
+<div id="sky"><svg id="course" viewBox="0 0 1000 1000" preserveAspectRatio="none"><path id="lane0" d="M90 170H910Q950 170 950 210V330Q950 370 910 370H90Q50 370 50 410V560Q50 600 90 600H910Q950 600 950 640V770Q950 810 910 810H120" pathLength="1"/><path id="lane" d="M90 170H910Q950 170 950 210V330Q950 370 910 370H90Q50 370 50 410V560Q50 600 90 600H910Q950 600 950 640V770Q950 810 910 810H120" pathLength="1"/></svg><div id="holes"></div><div id="runner"></div></div>
+<div class="progress" id="progress"></div>
+<div class="bar" id="bar"><img src="assets/vavada.svg" alt="Vavada"><span>Don't Look Down</span></div>
+
+<section class="slide" id="hero">
+  <div class="frame"><div class="bg"><picture><source media="(max-width:640px)" srcset="assets/hero-m.jpg"><img src="assets/hero.jpg" alt="Concept render: an obstacle course on a platform beneath a black Vavada hot air balloon above the clouds at sunrise"></picture></div><div class="shade"></div></div>
+  <div class="inner"><h1><span class="split">Don't</span><br><span class="split">Look Down.</span></h1><p class="who">Shelby Robbins × Vavada</p></div>
+  <div class="scrollcue">Scroll</div>
+</section>
+
+<section class="slide half" id="hook">
+  <div class="frame"><div class="bg zoom"><img src="assets/hook.jpg" alt="Concept render: a racer leaping between red balls over an open hole in the platform, clouds far below"></div><div class="shade"></div></div>
+  <div class="inner"><h2 class="r">Fall off, and <span class="grad">you're skydiving.</span></h2><p class="lead r d2">An obstacle course hanging from a hot air balloon above the clouds, with a hole under every stage. The last one standing wins.</p></div>
+</section>
+
+
+
+<section class="slide half" id="concept">
+  <div class="bg zoom"><img src="assets/concept.jpg" alt="Concept render: the obstacle course platform hanging beneath the black Vavada balloon above the clouds at sunrise"></div><div class="shade"></div>
+  <div class="inner"><div><div class="eyebrow r">The concept</div><h2 class="r d1">One balloon, <span class="grad">one course.</span></h2></div>
+  <div class="r d2"><p class="lead">A 12 by 20 metre platform hangs beneath a single Vavada balloon, the same size as the real football pitch that has already been flown this way. Inflatable lanes snake back and forth across it, and four stages cross open holes in the deck: monkey bars, a spinning log, big ball jumps and swinging ropes. Fall at any of them and you drop straight through into freefall, then open your parachute. Vavada is on the balloon, the course, the arch and every parachute.</p></div></div>
+</section>
+
+<section id="story"><div class="st-stage"><div class="st-head"><div class="eyebrow">How the race unfolds</div><h2>Six creators, four drops <span class="grad">and one way to win.</span></h2></div><div class="st-track"><div class="st-p"><div class="st-cap"><em>01</em><b>The monkey bars</b><p>Above the clouds the race begins. Shelby swings across the monkey bars, and under her feet there is no floor, only a square of open sky.</p></div><figure><img src="assets/st-bars.jpg" alt="Concept render: Shelby crossing the monkey bars over a hole in the platform, clouds far below" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>02</em><b>The spinning log</b><p>Kyle runs the rolling log across the second hole. One slip and he is out of the race and into the sky.</p></div><figure><img src="assets/st-log.jpg" alt="Concept render: Kyle running across a spinning red and white log over a hole" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>03</em><b>The big ball jumps</b><p>Callie leaps from ball to ball with thousands of feet of air beneath every jump.</p></div><figure><img src="assets/st-balls.jpg" alt="Concept render: Callie leaping between big red balls over a hole in the deck" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>04</em><b>The swinging ropes</b><p>Cora throws herself across the last drop on swinging ropes, reaching for the next one as the sun comes up behind her.</p></div><figure><img src="assets/st-ropes.jpg" alt="Concept render: Cora swinging on a rope over a hole in the platform at sunrise" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>05</em><b>Game over</b><p>Miss one grip and the course lets you go. Yusef drops straight through the deck, laughing, into freefall.</p></div><figure><img src="assets/st-fall.jpg" alt="Concept render: Yusef falling through a hole in the platform beneath the Vavada balloon" loading="lazy"></figure></div><div class="st-p"><div class="st-cap"><em>06</em><b>Out of the race</b><p>His Vavada parachute opens above the clouds and he floats down while the race carries on above him.</p></div><figure><img src="assets/st-canopy.jpg" alt="Concept render: a black Vavada parachute open above the clouds with the course hanging far above" loading="lazy"></figure></div></div><div class="st-bar"><i></i></div></div></section>
+
+
+
+<section class="slide" id="proof"><div class="inner"><div class="eyebrow r">Proof</div><h2 class="r d1">It's been <span class="grad">done for real.</span></h2><p class="lead r d2">These are real projects that were built, flown and filmed with a hot air balloon.</p><div class="reels r d3"><figure><video muted loop playsinline preload="none" poster="assets/ring.jpg"><source src="assets/ring.mp4" type="video/mp4"></video><figcaption>A boxing ring, for Stake</figcaption></figure><figure><video muted loop playsinline preload="none" poster="assets/pitch.jpg"><source src="assets/pitch.mp4" type="video/mp4"></video><figcaption>A football match, for Stake</figcaption></figure><figure><video muted loop playsinline preload="none" poster="assets/truck.jpg"><source src="assets/truck.mp4" type="video/mp4"></video><figcaption>A pickup truck, for Ford</figcaption></figure><figure><video muted loop playsinline preload="none" poster="assets/desk.jpg"><source src="assets/desk.mp4" type="video/mp4"></video><figcaption>An office on top of the balloon, for Aviator</figcaption></figure></div></div></section>
+
+<section class="slide" id="lead"><div class="inner">
+  <div><div class="eyebrow r">Led by</div><h2 class="r d1">Shelby <span class="grad">Robbins.</span></h2>
+  <p class="lead r d2">Skydiver and creator who films from hot air balloons, above the clouds, leading a crew of six creators through the course.</p>
+  <div class="stats r d3"><div><b><span data-count="35" data-dec="0">35</span>K+</b><span>followers on Instagram</span></div></div>
+  <div class="links r d4"><a href="https://www.instagram.com/shelbyyrobinss/" target="_blank" rel="noopener">@shelbyyrobinss</a></div></div>
+  <div class="photos r d2"><div><img src="assets/lead-1.jpg" alt="Shelby Robbins smiling at night in a cowboy hat" style="object-position:50% 30%"></div><div><img src="assets/lead-2.jpg" alt="Shelby Robbins on the edge of a hot air balloon basket" style="object-position:50% 40%"></div><div><img src="assets/lead-3.jpg" alt="Shelby Robbins under her parachute above the coast" style="object-position:50% 40%"></div></div>
+</div></section>
+
+<section class="slide" id="gets"><div class="inner">
+  <div class="eyebrow r">The partnership</div><h2 class="r d1">What Vavada <span class="grad">gets.</span></h2>
+  <div class="cards r d2">
+    <div class="card"><b>Two feed posts from Shelby Robbins</b><p>Both posted as Vavada collabs.</p></div>
+    <div class="card"><b>One hero film</b><p>The full project, posted as a collab across every creator involved.</p></div>
+    <div class="card"><b>A creator lineup handpicked by Vavada</b><p>Every creator posts their own reel. Subject to creator availability.</p></div>
+    <div class="card"><b>All raw footage</b><p>With usage rights across Vavada's channels.</p></div>
+  </div>
+</div></section>
+
+<section class="slide" id="time"><div class="inner">
+  <div class="eyebrow r">Timeline</div><h2 class="r d1">From green light <span class="grad">to takeoff.</span></h2>
+  <div class="track r d2"><div class="fill"></div><div class="stop"><i></i><em>February 2027</em><b>Green light</b><span>Approval starts the build of the platform and the course.</span></div><div class="stop"><i></i><em>April 2027</em><b>Takeoff</b><span>Above the clouds at sunrise.</span></div></div>
+</div></section>
+
+<section class="slide" id="invest"><div class="inner">
+  <div class="eyebrow r">Investment</div><div class="price r d1">$<span data-count="150000" data-comma="1">150,000</span></div>
+  <p class="lead r d2">The full project, from the build of the course to the final film.</p>
+</div></section>
+
+
+
+<section class="slide half" id="close">
+  <div class="bg zoom"><img src="assets/close.jpg" alt="A single sneaker on the edge of a hole in the deck, sunrise clouds far below"></div><div class="shade"></div>
+  <div class="inner"><div class="eyebrow r">Contact</div><h2 class="r d1">Produced by<br><span class="grad">Callie Rounds.</span></h2>
+  <p class="lead r d2">Project Manager</p><a class="mail r d3" href="mailto:callierounds@gmail.com">callierounds@gmail.com</a></div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){const R=[[['brawl','the crew in a staged brawl on deck'],['laugh','a pirate laughing at the ship\'s rail'],['plank','the pirate ship under the Vavada balloon above the clouds'],['rigging','two pirates climbing the rigging']],
+[['blonde','a pirate on deck at sunrise with a cutlass on her shoulder'],['freefall','pirates in freefall below the ship'],['lean','a pirate leaning on the ship\'s wheel'],['playfight','two pirates in a sword fight']]];
+const rows=[...document.querySelectorAll('#crew-reel .pc-row')];
+rows.forEach((row,r)=>{const set=R[r];[...set,...set,...set].forEach(([f,a])=>{const im=new Image();im.src='assets/show/'+f+'.jpg';im.alt='Concept render: '+a;im.loading='lazy';im.decoding='async';row.appendChild(im)})});
+let on=false,t=0,last=performance.now();new IntersectionObserver(e=>on=e[0].isIntersecting,{rootMargin:'200px'}).observe(document.getElementById('crew-reel'));
+(function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(on)t+=dt;
+ rows.forEach(row=>{const third=row.scrollWidth/3;if(!third)return;const x=(t*+row.dataset.speed)%third;row.style.transform='translateX('+(-x)+'px)'});requestAnimationFrame(loop)})(performance.now());})();
+gsapZoom();function gsapZoom(){if(!window.gsap||reduced)return;$$('.zoom img').forEach(i=>gsap.fromTo(i,{scale:1.14},{scale:1,ease:'none',scrollTrigger:{trigger:i.closest('.slide'),start:'top bottom',end:'bottom top',scrub:1}}))}
+const vids=$$('video');const vo=new IntersectionObserver(es=>es.forEach(e=>{const p=e.isIntersecting?e.target.play():e.target.pause();p&&p.catch(()=>{})}),{threshold:.3});vids.forEach(x=>vo.observe(x));
+const P=()=>{const h=document.documentElement;return Math.max(0,Math.min(1,h.scrollTop/(h.scrollHeight-h.clientHeight)))};
+function base(){$('#progress').style.width=P()*100+'%';$('#bar').classList.toggle('solid',document.documentElement.scrollTop>80)}
+addEventListener('scroll',base,{passive:true});base();
+
+;(function(){const sky=$('#sky'),lane=$('#lane'),run=$('#runner'),hw=$('#holes');const H=[.13,.42,.62,.86];const hs=H.map(t=>{const d=document.createElement('div');d.className='hole';hw.appendChild(d);return d});
+function pt(t){const L=lane.getTotalLength(),p=lane.getPointAtLength(t*L);return[p.x/1000*innerWidth,p.y/1000*innerHeight]}
+function place(){H.forEach((t,i)=>{const[x,y]=pt(t);hs[i].style.left=x+'px';hs[i].style.top=y+'px'})}
+function go(){const vh=innerHeight,a=$('#lead').offsetTop-vh*.6,b=$('#close').offsetTop-vh,p=Math.max(0,Math.min(1,(scrollY-a)/(b-a)));lane.style.strokeDashoffset=1-p;const[x,y]=pt(p);run.style.transform='translate('+x+'px,'+y+'px)';run.style.left=0;run.style.top=0;H.forEach((t,i)=>hs[i].classList.toggle('on',p>=t))}
+addEventListener('scroll',go,{passive:true});addEventListener('resize',()=>{place();go()});addEventListener('load',()=>{window.ScrollTrigger&&ScrollTrigger.refresh();place();go()});place();go()})();
+
+;(function(){const sec=$('#story');if(!sec)return;const tr=sec.querySelector('.st-track'),bar=sec.querySelector('.st-bar i'),P=[...sec.querySelectorAll('.st-p')];let x=0,max=0;
+function size(){max=Math.max(0,tr.scrollWidth-innerWidth);sec.style.height=(innerHeight+max*1.15)+'px';window.ScrollTrigger&&ScrollTrigger.refresh()}
+function tick(){const r=sec.getBoundingClientRect(),run=r.height-innerHeight,p=run>0?Math.min(1,Math.max(0,-r.top/run)):0;x+=(p*max-x)*.14;tr.style.transform='translate3d('+(-x)+'px,0,0)';bar.style.transform='scaleX('+p+')';
+ const c=innerWidth/2;P.forEach(e=>{const b=e.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-c)/innerWidth;e.style.filter="brightness("+(d<.36?1:Math.max(.35,1-(d-.36)*2)).toFixed(3)+")"});requestAnimationFrame(tick)}
+const stg=sec.querySelector('.st-stage');stg.style.touchAction='pan-y pinch-zoom';const ratio=()=>(sec.offsetHeight-innerHeight)/Math.max(1,max);
+ const inView=()=>{const r=sec.getBoundingClientRect();return r.top<=4&&r.bottom>=innerHeight-4};
+ stg.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)&&inView()){e.preventDefault();scrollBy(0,e.deltaX*ratio())}},{passive:false});
+ let tx=0,ty=0,lk=null;stg.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY;lk=null},{passive:true});
+ stg.addEventListener('touchmove',e=>{const t=e.touches[0],dx=tx-t.clientX,dy=ty-t.clientY;if(!lk&&(Math.abs(dx)>6||Math.abs(dy)>6))lk=Math.abs(dx)>Math.abs(dy)?'x':'y';if(lk==='x'){e.preventDefault();scrollBy(0,dx*ratio());tx=t.clientX;ty=t.clientY}},{passive:false});
+addEventListener('resize',size);addEventListener('load',size);size();tick()})();
+</script>
+</body>
+</html>
