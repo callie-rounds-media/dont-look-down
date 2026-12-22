@@ -280,12 +280,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 $$('.slide').forEach(s=>io.observe(s));
 $$('.split').forEach(el=>el.innerHTML=el.textContent.split(' ').map(w=>'<span class="wx">'+[...w].map(c=>'<span class="ch">'+c+'</span>').join('')+'</span>').join(' '));
 
-const snd=document.querySelector('.snd'),mu=document.getElementById('music');const setS=on=>{snd.querySelector('span').textContent=on?'Sound on':'Tap for sound';snd.querySelector('.w').setAttribute('d',on?'M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14':'M23 9l-6 6M17 9l6 6');snd.setAttribute('aria-label',on?'Turn sound off':'Turn sound on')};
-snd.addEventListener('click',e=>{e.stopPropagation();if(mu.paused){mu.play().then(()=>setS(true)).catch(()=>{})}else{mu.pause();setS(false)}});
-const shS=()=>{if(scrollY>innerHeight*.5){snd.classList.add('show');removeEventListener('scroll',shS)}};addEventListener('scroll',shS,{passive:true});shS();
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&!mu.paused){mu.pause();mu.dataset.r=1}else if(!document.hidden&&mu.dataset.r){mu.dataset.r='';mu.play().catch(()=>{})}});
-
-
 if(window.gsap&&!reduced){gsap.registerPlugin(ScrollTrigger);
  gsap.fromTo('#hero .wx',{y:60,opacity:0},{y:0,opacity:1,stagger:.14,duration:1.1,ease:'power3.out',delay:.1});
  gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'+=90%',scrub:1,pin:true,anticipatePin:1}})
